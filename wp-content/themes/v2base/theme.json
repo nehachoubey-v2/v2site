@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "settings": {
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    },
+    "typography": {
+      "fontSizes": [
+        { "name": "Small", "slug": "sm", "size": "14px" },
+        { "name": "Base", "slug": "base", "size": "16px" },
+        { "name": "Large", "slug": "lg", "size": "32px" }
+      ]
+    }
+  },
+  "styles": {
+    "typography": {
+      "fontFamily": "Inter, sans-serif"
+    }
+  }
+}

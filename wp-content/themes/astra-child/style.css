@@ -1,0 +1,78 @@
+/*
+Theme Name: Astra Child
+Theme URI: https://www.v2solutions.com/
+Description: Child theme for Astra theme
+Author: Your Name
+Author URI: https://www.v2solutions.com/
+Template: astra
+Version: 1.0.0
+Text Domain: astra-child
+*/
+
+/* Add  custom CSS below */
+
+.ast-narrow-container .site-content > .ast-container {
+    max-width: 100%;
+}
+
+/* .acf-hero-banner {
+    padding: 80px 20px;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.acf-hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.acf-hero-inner h1 {
+    color: #fff;
+}
+
+.hero-badge {
+    max-width: 120px;
+    margin-bottom: 20px;
+}
+
+.hero-ctas .btn {
+    display: inline-block;
+    margin-right: 15px;
+    padding: 12px 24px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+} */
+
+/* HERO */
+.acf-hero {
+    min-height: 420px;
+    background-size: cover;
+    background-position: center;
+}
+.acf-hero-inner {
+    background: rgba(0,0,0,0.55);
+    padding: 80px 20px;
+    color: #fff;
+    max-width: 1100px;
+    margin: auto;
+}
+.acf-hero h1 { font-size: 42px; }
+.acf-hero-subtitle { margin-top: 10px; }
+
+/* SIDEBAR */
+.acf-sidebar {
+    background: #f4f6f8;
+    padding: 25px;
+    margin-top: 30px;
+}
+.acf-sidebar-btn {
+    display: block;
+    margin-top: 15px;
+    background: #0057ff;
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+}
+
